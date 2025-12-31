@@ -1,0 +1,17 @@
+/target/
+/.idea/
+/*.iml
+*.log
+.DS_Store
+Thumbs.db
+/*.class
+/*.jar
+/.settings/
+
+# Maven
+dependency-reduced-pom.xml
+release.properties
+pom.xml.tag
+
+# IntelliJ
+out/
